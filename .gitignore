@@ -1,0 +1,54 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+.venv311/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.streamlit/credentials.toml
+
+# Generated files
+outputs/*
+!outputs/.gitkeep
+
+reports/*
+!reports/.gitkeep
+
+uploads/*
+!uploads/.gitkeep
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.engine
+*.h5
+*.keras
+*.safetensors
+
+# Experiments
+runs/
+wandb/
+
+# Build files
+.dist/
+dist/
+build/
+*.egg-info/
+
+# Node dependencies
+node_modules/
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db
