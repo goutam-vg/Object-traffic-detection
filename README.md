@@ -70,3 +70,9 @@ object_trafficc detector/
 
 4. **Optional Custom Model:**
    Place your trained YOLOv8 weights file at `models/best.pt`. If omitted, TrafficVision AI automatically loads `yolov8n.pt`.
+
+
+## 📚 Research & Documentation
+
+- [IEEE Research Paper](docs/traffic_vision_IEEE.pdf)
+- [Paper Submission](docs/Paper_submission.pdf)
